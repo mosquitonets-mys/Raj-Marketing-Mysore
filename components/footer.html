@@ -1,269 +1,168 @@
 <!-- ============================================================
-     FOOTER — Raj Marketing Mysore (v3 MINIMAL)
-     Compact · 3-column desktop · 1-column mobile
+     FOOTER — Raj Marketing Mysore (v7 ULTRA MINIMAL · DARK GREY · ANIMATED BRAND)
+     Single row · animated brand · phone · legal
 ============================================================ -->
 <footer class="site-footer" role="contentinfo">
-  <div class="footer-main">
-    <div class="footer-inner">
+  <div class="footer-inner">
 
-      <!-- Brand -->
-      <div class="footer-brand-col">
-        <a href="index.html" class="footer-brand" aria-label="Raj Marketing Mysore Home">
-          <div class="footer-logo">
-            <img src="images/logo.png" alt="Raj Marketing logo"
-                 onerror="this.style.display='none';this.parentElement.innerHTML='<i class=\'fas fa-shield-alt\'></i>'">
-          </div>
-          <div>
-            <div class="footer-brand-name">Raj Marketing</div>
-            <div class="footer-brand-sub">MYSORE · EST. 2016</div>
-          </div>
-        </a>
-        <p class="footer-tagline">
-          Premium mosquito nets · Custom measurement · Professional installation
-        </p>
-      </div>
-
-      <!-- Quick links -->
-      <div class="footer-links-col">
-        <h4>Quick Links</h4>
-        <ul>
-          <li><a href="products.html">Products</a></li>
-          <li><a href="appointment.html">Book Measurement</a></li>
-          <li><a href="price-checker.html">AI Price</a></li>
-          <li><a href="track-order.html">Track Order</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-
-      <!-- Contact -->
-      <div class="footer-contact-col">
-        <h4>Contact</h4>
-        <ul class="footer-contact">
-          <li>
-            <i class="fas fa-phone-alt" aria-hidden="true"></i>
-            <a href="tel:+919483037385">+91 94830 37385</a>
-          </li>
-          <li>
-            <i class="fab fa-whatsapp" aria-hidden="true"></i>
-            <a href="https://wa.me/919483037385" target="_blank" rel="noopener">WhatsApp</a>
-          </li>
-          <li>
-            <i class="fas fa-envelope" aria-hidden="true"></i>
-            <a href="mailto:info@rajmarketingmysore.info">info@rajmarketingmysore.info</a>
-          </li>
-          <li>
-            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
-            <span>Hebbal, Mysuru – 571130</span>
-          </li>
-        </ul>
-      </div>
+    <!-- Left: brand + phone -->
+    <div class="footer-left">
+      <span class="footer-brand" data-text="Raj Marketing Mysore">Raj Marketing Mysore</span>
+      <span class="footer-sep" aria-hidden="true">·</span>
+      <a class="footer-phone" href="tel:+919483037385">+91 94830 37385</a>
     </div>
 
-    <!-- Bottom bar -->
-    <div class="footer-bottom">
-      <div class="footer-copy">
-        © <span id="footerYear">2026</span> Raj Marketing Mysore · GST: 29GKYPM6953C1ZA
-      </div>
-      <div class="footer-legal">
-        <a href="terms.html">Terms</a>
-        <span aria-hidden="true">·</span>
-        <a href="privacy.html">Privacy</a>
-        <span aria-hidden="true">·</span>
-        <a href="refund.html">Refund</a>
-      </div>
+    <!-- Right: legal -->
+    <div class="footer-right">
+      <a href="terms.html">Terms</a>
+      <span aria-hidden="true">·</span>
+      <a href="privacy.html">Privacy</a>
+      <span aria-hidden="true">·</span>
+      <a href="refund.html">Refund</a>
     </div>
+  </div>
+
+  <!-- Bottom line -->
+  <div class="footer-bottom">
+    <span>© <span id="footerYear">2026</span> Raj Marketing Mysore</span>
+    <span class="footer-gst">GST: 29GKYPM6953C1ZA</span>
   </div>
 </footer>
 
 <style id="footerStyles">
 .site-footer{
-  background:linear-gradient(180deg,#0f1b33 0%,#0b1428 100%);
+  background:#1f2937;
   color:#cbd5e1;
-  margin-top:40px;
-  border-top:1px solid rgba(251,191,36,.15);
-}
-.footer-main{
-  max-width:1280px;
-  margin:0 auto;
-  padding:36px 20px 0;
+  border-top:1px solid #374151;
+  font-size:12.5px;
 }
 .footer-inner{
-  display:grid;
-  grid-template-columns:1.6fr 1fr 1.4fr;
-  gap:32px;
-  padding-bottom:28px;
-  border-bottom:1px solid rgba(255,255,255,.08);
-}
-
-/* Brand column */
-.footer-brand{
-  display:flex;
-  align-items:center;
-  gap:10px;
-  text-decoration:none;
-  margin-bottom:10px;
-}
-.footer-logo{
-  width:42px;
-  height:42px;
-  border-radius:11px;
-  background:linear-gradient(135deg,#fbbf24,#d97706);
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  color:#0f1b33;
-  font-size:20px;
-  flex-shrink:0;
-  box-shadow:0 4px 14px rgba(251,191,36,.3);
-  overflow:hidden;
-}
-.footer-logo img{
-  width:100%;
-  height:100%;
-  object-fit:contain;
-  padding:4px;
-  background:#fff;
-}
-.footer-brand-name{
-  color:#fbbf24;
-  font-size:17px;
-  font-weight:900;
-  letter-spacing:-.3px;
-  line-height:1.1;
-}
-.footer-brand-sub{
-  color:rgba(251,191,36,.65);
-  font-size:9px;
-  font-weight:700;
-  letter-spacing:2px;
-  margin-top:2px;
-}
-.footer-tagline{
-  font-size:12.5px;
-  line-height:1.6;
-  color:#94a3b8;
-  margin-top:6px;
-  max-width:280px;
-}
-
-/* Links column */
-.footer-links-col h4,
-.footer-contact-col h4{
-  color:#fbbf24;
-  font-size:11px;
-  font-weight:900;
-  text-transform:uppercase;
-  letter-spacing:1.5px;
-  margin-bottom:12px;
-}
-.footer-links-col ul{
-  list-style:none;
-  padding:0;
-  margin:0;
-  display:flex;
-  flex-direction:column;
-  gap:7px;
-}
-.footer-links-col ul a{
-  color:#cbd5e1;
-  text-decoration:none;
-  font-size:12.5px;
-  transition:.2s;
-  display:inline-block;
-}
-.footer-links-col ul a:hover{
-  color:#fbbf24;
-  transform:translateX(2px);
-}
-
-/* Contact column */
-.footer-contact{
-  list-style:none;
-  padding:0;
-  margin:0;
-  display:flex;
-  flex-direction:column;
-  gap:9px;
-}
-.footer-contact li{
-  display:flex;
-  align-items:flex-start;
-  gap:9px;
-  font-size:12.5px;
-  color:#cbd5e1;
-  line-height:1.5;
-}
-.footer-contact li i{
-  color:#fbbf24;
-  font-size:12px;
-  margin-top:3px;
-  flex-shrink:0;
-  width:14px;
-}
-.footer-contact li a{
-  color:#cbd5e1;
-  text-decoration:none;
-}
-.footer-contact li a:hover{ color:#fbbf24; }
-
-/* Bottom bar */
-.footer-bottom{
   max-width:1280px;
   margin:0 auto;
-  padding:16px 20px;
+  padding:18px 20px 0;
   display:flex;
-  flex-wrap:wrap;
-  justify-content:space-between;
   align-items:center;
-  gap:10px;
-}
-.footer-copy{
-  font-size:11.5px;
-  color:#94a3b8;
-}
-.footer-legal{
-  display:flex;
+  justify-content:space-between;
+  gap:16px;
   flex-wrap:wrap;
+}
+
+/* Left: brand + phone */
+.footer-left{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  flex-wrap:wrap;
+}
+.footer-sep{
+  color:#4b5563;
+  font-size:11px;
+}
+.footer-phone{
+  color:#fbbf24;
+  font-weight:700;
+  text-decoration:none;
+  transition:color .15s;
+}
+.footer-phone:hover{ color:#fcd34d; }
+
+/* ============ ANIMATED BUSINESS NAME ============ */
+.footer-brand{
+  font-size:13px;
+  font-weight:900;
+  letter-spacing:-.2px;
+  color:#f9fafb;
+  position:relative;
+  display:inline-block;
+  white-space:nowrap;
+  background:linear-gradient(90deg,#f9fafb,#fbbf24,#fcd34d,#fbbf24,#f9fafb);
+  background-size:200% auto;
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+  animation:
+    footerBrandShift 4s ease-in-out infinite,
+    footerBrandMove 4s ease-in-out infinite;
+}
+.footer-brand::before{
+  content:attr(data-text);
+  position:absolute;
+  inset:0;
+  background:linear-gradient(90deg,transparent 0%,transparent 35%,rgba(255,255,255,.9) 50%,transparent 65%,transparent 100%);
+  background-size:300% 100%;
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+  animation:footerBrandShine 3s ease-in-out infinite;
+  pointer-events:none;
+}
+@keyframes footerBrandShift{
+  0%,100%{ background-position:0% center; }
+  50%{ background-position:100% center; }
+}
+@keyframes footerBrandMove{
+  0%,100%{ letter-spacing:-.2px; }
+  50%{ letter-spacing:.8px; }
+}
+@keyframes footerBrandShine{
+  0%{ background-position:200% center; }
+  100%{ background-position:-100% center; }
+}
+
+/* Right: legal */
+.footer-right{
+  display:flex;
   align-items:center;
   gap:6px;
   font-size:11.5px;
-  color:#94a3b8;
 }
-.footer-legal a{
-  color:#cbd5e1;
+.footer-right a{
+  color:#9ca3af;
   text-decoration:none;
-  transition:.2s;
+  transition:color .15s;
 }
-.footer-legal a:hover{ color:#fbbf24; }
+.footer-right a:hover{ color:#fbbf24; }
+.footer-right span{ color:#4b5563; }
+
+/* Bottom line */
+.footer-bottom{
+  max-width:1280px;
+  margin:0 auto;
+  padding:8px 20px 14px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  flex-wrap:wrap;
+  font-size:11px;
+  color:#6b7280;
+}
+.footer-gst{
+  font-size:10.5px;
+  letter-spacing:.3px;
+}
 
 /* Responsive */
-@media (max-width:900px){
-  .footer-inner{
-    grid-template-columns:1fr 1fr;
-    gap:24px;
-  }
-  .footer-brand-col{
-    grid-column:1 / -1;
-  }
-}
 @media (max-width:560px){
-  .footer-main{ padding:28px 16px 0; }
   .footer-inner{
-    grid-template-columns:1fr;
-    gap:22px;
-    padding-bottom:22px;
+    padding:16px 16px 0;
+    gap:8px;
   }
   .footer-bottom{
-    flex-direction:column;
-    align-items:flex-start;
-    padding:14px 16px;
+    padding:6px 16px 12px;
+    font-size:10.5px;
   }
-  .footer-tagline{ max-width:100%; }
+  .footer-brand{ font-size:12px; }
+  .footer-phone{ font-size:12px; }
 }
+
+/* Reduced motion */
 @media (prefers-reduced-motion:reduce){
-  .footer-links-col ul a:hover,
-  .footer-contact li a:hover{
-    transform:none;
+  .footer-brand,
+  .footer-brand::before{
+    animation:none !important;
+    -webkit-text-fill-color:#f9fafb;
+    background:none;
   }
 }
 </style>
